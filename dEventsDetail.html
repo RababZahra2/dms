@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<title>Stitch Design</title>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0">
+<div class="text-primary size-8">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white">Acme University</h2>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Academics</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Admissions</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Research</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Campus Life</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full size-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-2xl"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAdpOIMc_p1XtQ35cDBlefDcmXyb_Ox2AYC-i-XZk0v2ANP_HmvPOIgaMFZlHM-Sav_-M-XbTiaDA7gEmpg68NTxEL2USm-CiZRluTYELNQGLZrzPPkW5qcWWOW7oc11MvY0ykRN8GSgVNbpDgZINAH0opMYNC2Hd7qpotVKd4F8ZCoDsJdwb2vNcb21xRXciuHEJ0COupkFbFDfDg-ejIVSnYLO1rHP45voPmG_p5k9lzuYZtmdztrDcqBBRUMSylWkrU95sctVamq");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-8 md:mb-12">
+<h1 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white tracking-tight">Department Events</h1>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+                Stay updated with the latest events happening in your department. Explore seminars, workshops, and competitions.
+              </p>
+</div>
+<div class="flex flex-wrap justify-center gap-2 mb-8 md:mb-12">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full px-4 text-sm font-medium bg-primary text-white transition-colors">
+                All Events
+              </button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full px-4 text-sm font-medium bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+                Seminars
+              </button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full px-4 text-sm font-medium bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+                Workshops
+              </button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full px-4 text-sm font-medium bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+                Competitions
+              </button>
+</div>
+<div class="space-y-8">
+<div class="grid md:grid-cols-5 gap-6 md:gap-8 items-center bg-background-light dark:bg-background-dark p-4 rounded-lg shadow-sm">
+<div class="md:col-span-2 w-full h-48 bg-center bg-no-repeat bg-cover rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjxHbpw1CYKW7FYPQqxusTvm3UaCEnEO5M19rPIVrIlyVL-orB20IrV9IkbMo6ApbniEqEh5iCMQAu15WclTgsCGfdF6G9uUy6baWpWprt3jiCsJWrFvqWPBQ-cKZllVNhuaBzKxdblLFEI5_AN7SKDsxM720QyjL_JczmTFlCNeAFFFGeAKJ7C_oOCjNINKZqBARs0WatrTBfcSwmDTKwuiWZL2hTmX8NcxrmHilpRrJCIp6OK-FKlqYI_wzj1dYEkT2H4rW77jUq");'></div>
+<div class="md:col-span-3">
+<p class="text-sm font-medium text-primary mb-1">Dec 12, 2023 • 10:00 AM</p>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Seminar on Advanced Data Analysis</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                    Learn about the latest techniques in data analysis and their applications in various fields.
+                  </p>
+<button class="inline-flex items-center justify-center rounded-lg h-10 px-5 text-sm font-medium bg-primary text-white hover:bg-primary/90 transition-colors">
+                    View Details
+                  </button>
+</div>
+</div>
+<div class="grid md:grid-cols-5 gap-6 md:gap-8 items-center bg-background-light dark:bg-background-dark p-4 rounded-lg shadow-sm">
+<div class="md:col-span-2 w-full h-48 bg-center bg-no-repeat bg-cover rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSlt85nUiqqUE4xWApFiGBk3yqjmaNmltVV_pG8lmREfiSeKNjkNSoaNtDEKxrqu617VQ1A1MF7gU3EIy8pfFX_Q1aGkLIPJbj-KqxJoXrgC5lKcqZil6D0d-QfwsDpRpiW1tj2e9RM2CbPUfFMZuE_VBoY0Oq4FecQg0mc624syYzH9Ve4b3p_CA26e5Qk61otUOJDT0Z-ZBNfe7rwcaok12RvEywNwNSjKlpX4XrevrOCK0aScdflGI5Htl1uxqpyyVRXz4TOaCD");'></div>
+<div class="md:col-span-3">
+<p class="text-sm font-medium text-primary mb-1">Dec 15, 2023 • 2:00 PM</p>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Workshop on Machine Learning Fundamentals</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                    A hands-on workshop covering the basics of machine learning algorithms and their implementation.
+                  </p>
+<button class="inline-flex items-center justify-center rounded-lg h-10 px-5 text-sm font-medium bg-primary text-white hover:bg-primary/90 transition-colors">
+                    View Details
+                  </button>
+</div>
+</div>
+<div class="grid md:grid-cols-5 gap-6 md:gap-8 items-center bg-background-light dark:bg-background-dark p-4 rounded-lg shadow-sm">
+<div class="md:col-span-2 w-full h-48 bg-center bg-no-repeat bg-cover rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChq_EPlfR4ELIA-gfYSW6lyxsBuFnHPXyr1kC1TZf9fXFzXhVaG__oF7TA3AZFzHNnuRmv_Sqz_wPsqiisIaptBRhk2jZ6aYXjnidbapCedNLGwZl8tG_XINx_HR9phEoxIc1VN6-ZBOhhVtJqkJqKeoM3-WBqpCA_nRVinaX0lu1FLqfP-HoD-gL_q5PAy1gQoHpjbaD85GiLHKwIt_Q8T1_Ptp9oaWj2ut3sG7g6tb73cNz2N_Tw6LSlza5-z6hf6LY6fZWjpmDB");'></div>
+<div class="md:col-span-3">
+<p class="text-sm font-medium text-primary mb-1">Dec 20, 2023 • All Day</p>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Inter-Departmental Coding Competition</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Showcase your coding skills and compete with students from other departments.</p>
+<button class="inline-flex items-center justify-center rounded-lg h-10 px-5 text-sm font-medium bg-primary/20 dark:bg-primary/30 text-primary dark:text-primary-light hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">
+                    Join Event
+                  </button>
+</div>
+</div>
+<div class="flex items-center justify-center pt-8">
+<nav class="flex items-center space-x-2">
+<a class="flex size-10 items-center justify-center rounded-full text-gray-500 dark:text-gray-400 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl"> chevron_left </span>
+</a>
+<a class="flex size-10 items-center justify-center rounded-full text-sm font-bold bg-primary text-white" href="#">1</a>
+<a class="flex size-10 items-center justify-center rounded-full text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors" href="#">2</a>
+<a class="flex size-10 items-center justify-center rounded-full text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors" href="#">3</a>
+<a class="flex size-10 items-center justify-center rounded-full text-gray-500 dark:text-gray-400 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl"> chevron_right </span>
+</a>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

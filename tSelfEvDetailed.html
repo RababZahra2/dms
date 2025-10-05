@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Teacher Evaluation Report</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            display: ["Inter"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen w-full flex-col">
+<header class="border-b border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark/50 backdrop-blur-sm sticky top-0 z-10">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<svg class="h-8 w-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">Academics Hub</h1>
+</div>
+<nav class="hidden items-center gap-6 text-sm font-medium lg:flex">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Courses</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Students</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Faculty</a>
+<a class="text-primary font-semibold" href="#">Reports</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="relative">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+</div>
+<img alt="User avatar" class="h-10 w-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL9inTyjPLzwfDG4vNDPKFmj1ic89EnZpSYIKWB8vKdqabenY7EYgd6bmva8d7YaXzSGyVmkJFXS50noq6R8EiLm7jKrve18I0zUAB-PiTFultt33Fy6snglE2AohuoM2Zyk2-o0XVVGiP4Jo0OYIz1KFbs3kRzE4lgd6fUriX_fpqEUX1_Izs--_kG_mOXa68Xgb3FPaachHipu-2YJ0XSMY1OXDuskjEVlOAOHH00ByQk1UW17F97dm3jbh7lyi9W8VJbLlfFum9"/>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
+<div class="mb-8">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">My Evaluation Report</h1>
+<p class="mt-2 text-gray-600 dark:text-gray-400">View your performance metrics and feedback for the current academic year.</p>
+</div>
+<div class="mb-8">
+<div class="flex justify-center">
+<div class="flex w-full max-w-md items-center rounded-full bg-gray-200 dark:bg-background-dark p-1">
+<label class="flex flex-1 cursor-pointer items-center justify-center rounded-full px-4 py-2 text-sm font-medium text-gray-600 dark:text-gray-400 has-[:checked]:bg-white dark:has-[:checked]:bg-gray-700 has-[:checked]:text-gray-900 dark:has-[:checked]:text-white has-[:checked]:shadow-sm">
+<span class="truncate">Semester 1</span>
+<input class="sr-only" name="period" type="radio" value="Semester 1"/>
+</label>
+<label class="flex flex-1 cursor-pointer items-center justify-center rounded-full px-4 py-2 text-sm font-medium text-gray-600 dark:text-gray-400 has-[:checked]:bg-white dark:has-[:checked]:bg-gray-700 has-[:checked]:text-gray-900 dark:has-[:checked]:text-white has-[:checked]:shadow-sm">
+<span class="truncate">Semester 2</span>
+<input class="sr-only" name="period" type="radio" value="Semester 2"/>
+</label>
+<label class="flex flex-1 cursor-pointer items-center justify-center rounded-full px-4 py-2 text-sm font-medium text-gray-600 dark:text-gray-400 has-[:checked]:bg-white dark:has-[:checked]:bg-gray-700 has-[:checked]:text-gray-900 dark:has-[:checked]:text-white has-[:checked]:shadow-sm">
+<span class="truncate">Academic Year</span>
+<input checked="" class="sr-only" name="period" type="radio" value="Academic Year"/>
+</label>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm">
+<div class="w-full max-w-4xl mx-4 bg-white dark:bg-background-dark rounded-xl shadow-2xl">
+<div class="p-6 sm:p-8">
+<div class="flex items-start justify-between">
+<div>
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white">Semester 1 Detailed Report</h2>
+<p class="mt-1 text-gray-600 dark:text-gray-400">Granular breakdown of your performance metrics.</p>
+</div>
+<button class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-300">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2">
+<div class="rounded-xl border border-gray-200 dark:border-gray-700 p-6">
+<h3 class="font-semibold text-gray-900 dark:text-white mb-4">Performance Breakdown</h3>
+<div class="space-y-4">
+<div class="flex items-center">
+<p class="w-1/3 text-sm font-medium text-gray-600 dark:text-gray-400">Teaching Quality</p>
+<div class="flex-1 bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-blue-500 h-2.5 rounded-full" style="width: 90%"></div>
+</div>
+<p class="ml-4 text-sm font-semibold text-gray-900 dark:text-white">4.5</p>
+</div>
+<div class="flex items-center">
+<p class="w-1/3 text-sm font-medium text-gray-600 dark:text-gray-400">Student Engagement</p>
+<div class="flex-1 bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-green-500 h-2.5 rounded-full" style="width: 84%"></div>
+</div>
+<p class="ml-4 text-sm font-semibold text-gray-900 dark:text-white">4.2</p>
+</div>
+<div class="flex items-center">
+<p class="w-1/3 text-sm font-medium text-gray-600 dark:text-gray-400">Punctuality</p>
+<div class="flex-1 bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-yellow-500 h-2.5 rounded-full" style="width: 100%"></div>
+</div>
+<p class="ml-4 text-sm font-semibold text-gray-900 dark:text-white">5.0</p>
+</div>
+<div class="flex items-center">
+<p class="w-1/3 text-sm font-medium text-gray-600 dark:text-gray-400">Course Material</p>
+<div class="flex-1 bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+<div class="bg-purple-500 h-2.5 rounded-full" style="width: 88%"></div>
+</div>
+<p class="ml-4 text-sm font-semibold text-gray-900 dark:text-white">4.4</p>
+</div>
+</div>
+<div class="mt-6 text-xs text-gray-500 dark:text-gray-400">Scores are out of 5.</div>
+</div>
+<div class="rounded-xl border border-gray-200 dark:border-gray-700 p-6">
+<h3 class="font-semibold text-gray-900 dark:text-white mb-4">Comparison to Department Average</h3>
+<div class="h-48">
+<div class="flex h-full items-end justify-around gap-4">
+<div class="flex flex-col items-center gap-2">
+<div class="flex items-end h-full">
+<div class="w-8 bg-primary rounded-t-md" style="height: 90%;"></div>
+<div class="w-8 bg-gray-300 dark:bg-gray-600 rounded-t-md" style="height: 80%;"></div>
+</div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Teaching</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex items-end h-full">
+<div class="w-8 bg-primary rounded-t-md" style="height: 84%;"></div>
+<div class="w-8 bg-gray-300 dark:bg-gray-600 rounded-t-md" style="height: 88%;"></div>
+</div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Engagement</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex items-end h-full">
+<div class="w-8 bg-primary rounded-t-md" style="height: 100%;"></div>
+<div class="w-8 bg-gray-300 dark:bg-gray-600 rounded-t-md" style="height: 95%;"></div>
+</div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Punctuality</p>
+</div>
+</div>
+</div>
+<div class="mt-4 flex justify-center gap-6 text-xs">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<span>Your Score</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-600"></div>
+<span>Dept. Average</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h3 class="font-semibold text-gray-900 dark:text-white mb-4">Feedback Comments</h3>
+<div class="space-y-4 max-h-48 overflow-y-auto pr-4">
+<div class="rounded-lg bg-gray-100 dark:bg-gray-800 p-4">
+<p class="text-sm text-gray-800 dark:text-gray-300">"Professor's lectures are very clear and organized. The examples used were extremely helpful for understanding complex topics."</p>
+</div>
+<div class="rounded-lg bg-gray-100 dark:bg-gray-800 p-4">
+<p class="text-sm text-gray-800 dark:text-gray-300">"Would appreciate more interactive class activities. Sometimes lectures can be a bit monotonous."</p>
+</div>
+<div class="rounded-lg bg-gray-100 dark:bg-gray-800 p-4">
+<p class="text-sm text-gray-800 dark:text-gray-300">"Always on time and prepared for class. The course materials are up-to-date and relevant."</p>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="px-6 py-2 bg-primary text-white font-semibold rounded-lg hover:bg-primary/90 transition-colors">Close</button>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

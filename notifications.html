@@ -1,0 +1,166 @@
+<html><head>
+  
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B600%3B700&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>SRZ</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #137fec;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+<div class="flex min-h-screen flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-gray-200 bg-white px-8 py-4 shadow-sm">
+<div class="flex items-center gap-4 text-slate-800">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 text-white">
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5-10-5-10 5z"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-slate-900">Software Department</h1>
+</div>
+<nav class="hidden items-center gap-6 md:flex">
+<a class="text-sm font-medium text-slate-600 hover:text-slate-900" href="#">Dashboard</a>
+<a class="text-sm font-medium text-slate-600 hover:text-slate-900" href="#">Activities</a>
+<a class="text-sm font-medium text-slate-600 hover:text-slate-900" href="#">Evaluations</a>
+<a class="text-sm font-medium text-slate-600 hover:text-slate-900" href="#">Events</a>
+<a class="rounded-md bg-slate-100 px-3 py-2 text-sm font-semibold text-slate-900" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 text-slate-500 hover:bg-slate-100 hover:text-slate-700">
+<span class="material-symbols-outlined"> notifications </span>
+<span class="absolute right-2 top-2 h-2 w-2 rounded-full bg-red-500"></span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAOBfjG9FpvGqzK3KwG23pwSoZJQkyakRgt-8pclglmdOXxr5QUaUBtKmGk-dYKcqfnmTrIM85m-OA7J9AoYKhvlvA_OA03dO9UFn6dGNZBuu51xzkoki1DgUsampQui8eXf2iZZSWChRJ6cFFT66C8BSUY2l5kn7Hhw86Dcfnhb9z9sZ7KpZa1IeCedkS_cZsiqgZ3BazvfHiVxlmOOsr99yZwx6-w8XReI3uWQwJoVG4qLFhzcTjiP3ISIHn3IT3rfGVG-tzsZmqF");'></div>
+</div>
+</header>
+<main class="flex-grow bg-slate-50 p-6 md:p-10">
+<div class="mx-auto max-w-4xl">
+<div class="mb-8">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900">Notification Preferences</h2>
+<p class="mt-2 text-slate-500">Manage how you receive notifications from the Academics Hub.</p>
+</div>
+<div class="space-y-10">
+<section class="rounded-lg border border-gray-200 bg-white shadow-sm">
+<div class="border-b border-gray-200 p-6">
+<h3 class="text-lg font-semibold text-slate-900">Supervisor Notifications</h3>
+<p class="mt-1 text-sm text-slate-500">Settings for department supervisors.</p>
+</div>
+<div class="divide-y divide-gray-200 p-6">
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">Email Notifications</p>
+<p class="text-sm text-slate-500">Receive email summaries and alerts.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">New Activity Requests</p>
+<p class="text-sm text-slate-500">Notify when a teacher submits a new activity request.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">Evaluation Submissions</p>
+<p class="text-sm text-slate-500">Notify when an evaluation is submitted for review.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+</div>
+</section>
+<section class="rounded-lg border border-gray-200 bg-white shadow-sm">
+<div class="border-b border-gray-200 p-6">
+<h3 class="text-lg font-semibold text-slate-900">Teacher Notifications</h3>
+<p class="mt-1 text-sm text-slate-500">Settings for teachers.</p>
+</div>
+<div class="divide-y divide-gray-200 p-6">
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">Evaluation Deadlines</p>
+<p class="text-sm text-slate-500">Reminders for upcoming evaluation deadlines.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">Student Feedback</p>
+<p class="text-sm text-slate-500">Notify when new student feedback is received.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">Activity Updates</p>
+<p class="text-sm text-slate-500">Updates on your scheduled activities.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+</div>
+</section>
+<section class="rounded-lg border border-gray-200 bg-white shadow-sm">
+<div class="border-b border-gray-200 p-6">
+<h3 class="text-lg font-semibold text-slate-900">Student Notifications</h3>
+<p class="mt-1 text-sm text-slate-500">Settings for students.</p>
+</div>
+<div class="divide-y divide-gray-200 p-6">
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">Upcoming Events</p>
+<p class="text-sm text-slate-500">Reminders for events you are a part of.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+<div class="flex items-center justify-between py-4">
+<div>
+<p class="font-medium text-slate-800">Evaluation Results</p>
+<p class="text-sm text-slate-500">Notify when your evaluation results are published.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-[var(--primary-color)] peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300"></div>
+</label>
+</div>
+</div>
+</section>
+</div>
+<div class="mt-8 flex justify-end gap-3 border-t border-gray-200 pt-6">
+<button class="rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50">
+              Cancel
+            </button>
+<button class="rounded-md bg-[var(--primary-color)] px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">
+              Save Changes
+            </button>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

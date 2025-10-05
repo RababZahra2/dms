@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark border-b border-gray-200 dark:border-gray-700/50 shadow-sm sticky top-0 z-10">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<svg class="h-8 w-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">Acme University</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Academics</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Admissions</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Research</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Student Life</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-primary dark:hover:text-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDt7PqV0M5Sd8q2tp1V_E2zoQ8-uwt6hZ9CfQsvunpwAgmgS_Q4x7ShjeZuwkMsqt95i3HOg4ekLyKDW6j_4r5BRPFtgeB4j4qQkcQE6cpxKLtoTciSah3Kanm6O_bn4X1AGzSgTAnQd8UwS10gpyZJ1SYbVx_ED2GXARPpt1nZXsDvHSgfeO7fCw5dDlrb0FCqA1LHN5pTgWGMlSUaMir_igOln5arLcLCZWXGw15NjZU4X-55JaONTd9lC7rinNso-DDSmgJ2t4x5");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-4xl mx-auto">
+<div class="mb-6">
+<nav aria-label="Breadcrumb" class="flex">
+<ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+<li class="inline-flex items-center">
+<a class="inline-flex items-center text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-400 dark:hover:text-white" href="#"> Events </a>
+</li>
+<li>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-gray-400"> chevron_right </span>
+<a class="ms-1 text-sm font-medium text-gray-700 hover:text-primary md:ms-2 dark:text-gray-400 dark:hover:text-white" href="#">Student Events</a>
+</div>
+</li>
+<li aria-current="page">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-gray-400"> chevron_right </span>
+<span class="ms-1 text-sm font-medium text-gray-500 md:ms-2 dark:text-gray-400">Event Details</span>
+</div>
+</li>
+</ol>
+</nav>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-lg overflow-hidden">
+<div class="p-6 sm:p-8">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">Campus Sustainability Workshop</h2>
+<p class="text-gray-600 dark:text-gray-300 leading-relaxed">Join us for an interactive workshop focused on sustainable practices on campus. Learn about reducing waste, conserving energy, and promoting eco-friendly initiatives. This workshop will feature hands-on activities and discussions led by environmental experts.</p>
+</div>
+<div class="border-t border-gray-200 dark:border-gray-700/50 px-6 sm:px-8 py-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Event Details</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1"> calendar_month </span>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Date</p>
+<p class="font-medium text-gray-800 dark:text-gray-200">October 26, 2024</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1"> schedule </span>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Time</p>
+<p class="font-medium text-gray-800 dark:text-gray-200">10:00 AM - 12:00 PM</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1"> location_on </span>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Location</p>
+<p class="font-medium text-gray-800 dark:text-gray-200">Student Union, Room 205</p>
+</div>
+</div>
+<div class="flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1"> person </span>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Coordinator</p>
+<p class="font-medium text-gray-800 dark:text-gray-200">Dr. Emily Carter</p>
+</div>
+</div>
+<div class="flex items-start md:col-span-2">
+<span class="material-symbols-outlined text-primary mr-3 mt-1"> checklist </span>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Prerequisites</p>
+<p class="font-medium text-gray-800 dark:text-gray-200">None</p>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-200 dark:border-gray-700/50 px-6 sm:px-8 py-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Schedule</h3>
+<div class="relative">
+<div class="absolute left-4 top-4 bottom-4 w-0.5 bg-gray-200 dark:bg-gray-700"></div>
+<div class="space-y-8">
+<div class="relative flex items-start">
+<div class="absolute left-4 top-4 -ml-2 h-4 w-4 rounded-full bg-primary ring-8 ring-white dark:ring-background-dark/50"></div>
+<div class="ml-12">
+<p class="font-medium text-gray-800 dark:text-gray-200">Introduction to Sustainability</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">10:00 AM - 10:30 AM</p>
+</div>
+</div>
+<div class="relative flex items-start">
+<div class="absolute left-4 top-4 -ml-2 h-4 w-4 rounded-full bg-primary ring-8 ring-white dark:ring-background-dark/50"></div>
+<div class="ml-12">
+<p class="font-medium text-gray-800 dark:text-gray-200">Hands-on Activities</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">10:30 AM - 12:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-background-dark/70 px-6 sm:px-8 py-6">
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+<div>
+<p class="font-medium text-gray-800 dark:text-gray-200">Ready to join?</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Registration is now open. Seats are limited!</p>
+</div>
+<button class="w-full sm:w-auto inline-flex items-center justify-center rounded-lg bg-primary px-5 py-3 text-sm font-medium text-white shadow-md transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark">
+<span class="material-symbols-outlined mr-2"> how_to_reg </span>
+                  Register for Event
+                </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

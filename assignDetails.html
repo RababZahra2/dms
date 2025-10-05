@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="flex h-full grow flex-col">
+<header class="flex h-16 shrink-0 items-center justify-between border-b border-slate-200 dark:border-slate-800 px-6">
+<div class="flex items-center gap-3">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold text-slate-900 dark:text-white">Acme University</h2>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary" href="#">Dashboard</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary" href="#">Courses</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary" href="#">Calendar</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary" href="#">Messages</a>
+</nav>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCdRTL_WOqCtCN3tXiVOyZjSyfQii8QXdPQqxwr1NItg3qrg_QaU-oy_6T4JWSLv3Ftp00xr_9dnBywZkfcwgpxDvpftCA-LI9j8AUY4kAq7WlZIGlPhVSq0FFFNo2zGtVB012Z81YDKpQ4jHba8Z5UyhQfVpnV3ebhmuVubHZ-lqmBTUMJD769fHX4nJO3I1EstIDJbezhgM3dGU1jFxYB5645Do_FJNfCAz1Us0X-HSxPhK-du-OV5ujBHj1vylUJzhjx2PUrUpDn");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 py-8 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-4xl">
+<div class="mb-6">
+<nav class="flex items-center text-sm font-medium">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary" href="#">Courses</a>
+<span class="mx-2 text-slate-400 dark:text-slate-500">/</span>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary" href="#">Introduction to Psychology</a>
+<span class="mx-2 text-slate-400 dark:text-slate-500">/</span>
+<span class="text-slate-700 dark:text-slate-300">Assignment 1: Essay</span>
+</nav>
+</div>
+<div class="mb-6">
+<h1 class="text-3xl font-bold text-slate-900 dark:text-white">Assignment 1: Essay</h1>
+<p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Due: October 26, 2024</p>
+</div>
+<p class="mb-8 text-slate-600 dark:text-slate-300">Write a 500-word essay on the impact of social media on adolescent mental health. Include at least three references from peer-reviewed journals.</p>
+<h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">Student Submissions</h2>
+<div class="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark shadow-sm">
+<table class="w-full text-sm">
+<thead class="bg-slate-50 dark:bg-slate-900/50">
+<tr>
+<th class="px-4 py-3 text-left font-semibold text-slate-700 dark:text-slate-300">Student Name</th>
+<th class="px-4 py-3 text-left font-semibold text-slate-700 dark:text-slate-300">Submission Status</th>
+<th class="px-4 py-3 text-left font-semibold text-slate-700 dark:text-slate-300 w-24">Grade</th>
+<th class="px-4 py-3 text-left font-semibold text-slate-700 dark:text-slate-300">Comments</th>
+<th class="px-4 py-3 text-left font-semibold text-slate-700 dark:text-slate-300">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="p-4 align-top">Emily Carter</td>
+<td class="p-4 align-top">
+<span class="inline-flex items-center rounded bg-green-100 dark:bg-green-900/50 px-2 py-1 text-xs font-medium text-green-700 dark:text-green-300">Submitted</span>
+</td>
+<td class="p-4 align-top">
+<input class="w-20 rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="A"/>
+</td>
+<td class="p-4 align-top">
+<input class="w-full rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="Excellent work, well-researched."/>
+</td>
+<td class="p-4 align-top">
+<a class="font-medium text-primary hover:underline" href="#">View Submission</a>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="p-4 align-top">David Lee</td>
+<td class="p-4 align-top">
+<span class="inline-flex items-center rounded bg-green-100 dark:bg-green-900/50 px-2 py-1 text-xs font-medium text-green-700 dark:text-green-300">Submitted</span>
+</td>
+<td class="p-4 align-top">
+<input class="w-20 rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="B+"/>
+</td>
+<td class="p-4 align-top">
+<input class="w-full rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="Good effort, needs more analysis."/>
+</td>
+<td class="p-4 align-top">
+<a class="font-medium text-primary hover:underline" href="#">View Submission</a>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="p-4 align-top">Sarah Chen</td>
+<td class="p-4 align-top">
+<span class="inline-flex items-center rounded bg-yellow-100 dark:bg-yellow-900/50 px-2 py-1 text-xs font-medium text-yellow-800 dark:text-yellow-300">Late</span>
+</td>
+<td class="p-4 align-top">
+<input class="w-20 rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="C"/>
+</td>
+<td class="p-4 align-top">
+<input class="w-full rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="Late submission, needs improvement."/>
+</td>
+<td class="p-4 align-top">
+<a class="font-medium text-primary hover:underline" href="#">View Submission</a>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="p-4 align-top">Michael Davis</td>
+<td class="p-4 align-top">
+<span class="inline-flex items-center rounded bg-red-100 dark:bg-red-900/50 px-2 py-1 text-xs font-medium text-red-700 dark:text-red-300">Not Submitted</span>
+</td>
+<td class="p-4 align-top">
+<input class="w-20 rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" placeholder="N/A" type="text" value=""/>
+</td>
+<td class="p-4 align-top">
+<input class="w-full rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="No submission received."/>
+</td>
+<td class="p-4 align-top text-slate-400 dark:text-slate-500">N/A</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+<td class="p-4 align-top">Olivia Rodriguez</td>
+<td class="p-4 align-top">
+<span class="inline-flex items-center rounded bg-green-100 dark:bg-green-900/50 px-2 py-1 text-xs font-medium text-green-700 dark:text-green-300">Submitted</span>
+</td>
+<td class="p-4 align-top">
+<input class="w-20 rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="A-"/>
+</td>
+<td class="p-4 align-top">
+<input class="w-full rounded border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-200 focus:border-primary focus:ring-primary" type="text" value="Well-written, minor formatting issues."/>
+</td>
+<td class="p-4 align-top">
+<a class="font-medium text-primary hover:underline" href="#">View Submission</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<footer class="mt-8 flex justify-end gap-4">
+<button class="rounded-lg bg-slate-200 dark:bg-slate-800 px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-300 dark:hover:bg-slate-700">Back to Assignments</button>
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white hover:bg-primary/90">Save Grades</button>
+</footer>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

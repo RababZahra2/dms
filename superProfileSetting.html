@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark/50 backdrop-blur-sm sticky top-0 z-10 border-b border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<div class="flex-shrink-0">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+</div>
+<h1 class="text-xl font-bold">Academics Hub</h1>
+</div>
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+<a class="hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="hover:text-primary transition-colors" href="#">Departments</a>
+<a class="hover:text-primary transition-colors" href="#">Evaluations</a>
+<a class="hover:text-primary transition-colors" href="#">Events</a>
+<a class="hover:text-primary transition-colors" href="#">Reports</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="relative">
+<button class="flex items-center justify-center h-10 w-10 rounded-full bg-gray-100 dark:bg-gray-800/50 hover:bg-gray-200 dark:hover:bg-gray-700/50 transition-colors">
+<span class="material-symbols-outlined">
+                  notifications
+                </span>
+</button>
+</div>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCW2KuvGsb2TS2lU46hYev4aJt2uvOi7jQdR9r-zpiu7l993ldwWBfKcnrq_zq6Vd3s__T75LIDDag93Oob-kwv2bgmAVLIY_H41FAR5xRob0ObMxv4y9imSaLMz3cd4EsoZXxyQMF3kou-YyR6kdUGiFcnmhmM1GDeN3z2XTw0uOSHNnHkEX6OXxrlvRxkCcJ7DzGDIsYARU6T1EQKecavkMGg6iDmRHMy9JkWzYut4dWL05DLXMSFnn0IR7PoOYf8N2187amdxhOV");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+<div class="max-w-3xl mx-auto">
+<div class="mb-8">
+<h2 class="text-3xl font-bold tracking-tight">User Profile Settings</h2>
+<p class="mt-2 text-gray-500 dark:text-gray-400">Manage your personal information and account settings.</p>
+</div>
+<div class="space-y-10">
+<div class="bg-background-light dark:bg-background-dark/50 p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<h3 class="text-lg font-semibold mb-4">Personal Information</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="col-span-1">
+<label class="block text-sm font-medium mb-1" for="fullName">Full Name</label>
+<input class="form-input w-full rounded border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-primary focus:border-primary" id="fullName" type="text" value="Dr. Evelyn Reed"/>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium mb-1" for="phoneNumber">Phone Number</label>
+<input class="form-input w-full rounded border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-primary focus:border-primary" id="phoneNumber" type="tel" value="+1 (555) 123-4567"/>
+</div>
+<div class="col-span-2">
+<label class="block text-sm font-medium mb-1" for="email">Email</label>
+<input class="form-input w-full rounded border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-primary focus:border-primary" id="email" type="email" value="e.reed@university.edu"/>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark/50 p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<h3 class="text-lg font-semibold mb-4">Password Management</h3>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium mb-1" for="currentPassword">Current Password</label>
+<input class="form-input w-full rounded border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-primary focus:border-primary" id="currentPassword" type="password"/>
+</div>
+<div>
+<label class="block text-sm font-medium mb-1" for="newPassword">New Password</label>
+<input class="form-input w-full rounded border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-primary focus:border-primary" id="newPassword" placeholder="Enter new password" type="password"/>
+</div>
+<div>
+<label class="block text-sm font-medium mb-1" for="confirmPassword">Confirm New Password</label>
+<input class="form-input w-full rounded border-gray-300 dark:border-gray-700 bg-background-light dark:bg-background-dark focus:ring-primary focus:border-primary" id="confirmPassword" placeholder="Confirm new password" type="password"/>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark/50 p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<h3 class="text-lg font-semibold mb-2">Notification Preferences</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Manage your notification settings to control how you receive updates and alerts.</p>
+<button class="inline-flex items-center justify-center px-4 py-2 text-sm font-medium rounded bg-primary/10 dark:bg-primary/20 text-primary hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                Go to Notification Settings
+            </button>
+</div>
+<div class="flex justify-end pt-4">
+<button class="bg-primary text-white font-bold py-2 px-6 rounded-lg hover:bg-opacity-90 transition-all">
+              Update Profile
+            </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

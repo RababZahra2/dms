@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Course Details</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .table-auto th, .table-auto td {
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen">
+<aside class="w-64 bg-background-light dark:bg-background-dark p-6 border-r border-gray-200 dark:border-gray-700 flex-shrink-0">
+<div class="flex items-center gap-3 mb-8">
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPfMeFGuUHJgakJQNlGamzlEVNHYpXgeskXQrylQ_QEFn8B3YEIuTBtxjLbRcUIrwHK6s_hu8RWaZ7OAMxdkv51pVCADSD-diw7Z1xfjO7DP-1XmeluHJjiRhO2zdU0bWYglLfiDD7OhXzJTpZbClEibCF80QkRY19gY18sc8GZffTBsYntVuDIBKd0t6-pUVIQ0euCnlndQ3x-KnWXKcuxZpeGiY_kIv6pMNPnvKWnuDcxhOoO3q62TkgAsAk1uwrPEzwUnXGP1Bg");'></div>
+<div>
+<h1 class="text-base font-bold text-gray-900 dark:text-white">Ms. Harper</h1>
+<p class="text-sm text-gray-500 dark:text-gray-400">Teacher</p>
+</div>
+</div>
+<nav class="space-y-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"></path></svg>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded bg-primary text-white" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M216,40H136V24a8,8,0,0,0-16,0V40H40A16,16,0,0,0,24,56V176a16,16,0,0,0,16,16H79.36L57.75,219a8,8,0,0,0,12.5,10l29.59-37h56.32l29.59,37a8,8,0,1,0,12.5-10l-21.61-27H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM104,144a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm32,0a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm32,0a8,8,0,0,1-16,0V88a8,8,0,0,1,16,0Z"></path></svg>
+<span>Courses</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"></path></svg>
+<span>Students</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M216,40H136V24a8,8,0,0,0-16,0V40H40A16,16,0,0,0,24,56V176a16,16,0,0,0,16,16H79.36L57.75,219a8,8,0,0,0,12.5,10l29.59-37h56.32l29.59,37a8,8,0,1,0,12.5-10l-21.61-27H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,136H40V56H216V176ZM104,120v24a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm32-16v40a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm32-16v56a8,8,0,0,1-16,0V88a8,8,0,0,1,16,0Z"></path></svg>
+<span>Evaluations</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm88-29.84q.06-2.16,0-4.32l14.92-18.64a8,8,0,0,0,1.48-7.06,107.21,107.21,0,0,0-10.88-26.25,8,8,0,0,0-6-3.93l-23.72-2.64q-1.48-1.56-3-3L186,40.54a8,8,0,0,0-3.94-6,107.71,107.71,0,0,0-26.25-10.87,8,8,0,0,0-7.06,1.49L130.16,40Q128,40,125.84,40L107.2,25.11a8,8,0,0,0-7.06-1.48A107.6,107.6,0,0,0,73.89,34.51a8,8,0,0,0-3.93,6L67.32,64.27q-1.56,1.49-3,3L40.54,70a8,8,0,0,0-6,3.94,107.71,107.71,0,0,0-10.87,26.25,8,8,0,0,0,1.49,7.06L40,125.84Q40,128,40,130.16L25.11,148.8a8,8,0,0,0-1.48,7.06,107.21,107.21,0,0,0,10.88,26.25,8,8,0,0,0,6,3.93l23.72,2.64q1.49,1.56,3,3L70,215.46a8,8,0,0,0,3.94,6,107.71,107.71,0,0,0,26.25,10.87,8,8,0,0,0,7.06-1.49L125.84,216q2.16.06,4.32,0l18.64,14.92a8,8,0,0,0,7.06,1.48,107.21,107.21,0,0,0,26.25-10.88,8,8,0,0,0,3.93-6l2.64-23.72q1.56-1.48,3-3L215.46,186a8,8,0,0,0,6-3.94,107.71,107.71,0,0,0,10.87-26.25,8,8,0,0,0-1.49-7.06Zm-16.1-6.5a73.93,73.93,0,0,1,0,8.68,8,8,0,0,0,1.74,5.48l14.19,17.73a91.57,91.57,0,0,1-6.23,15L187,173.11a8,8,0,0,0-5.1,2.64,74.11,74.11,0,0,1-6.14,6.14,8,8,0,0,0-2.64,5.1l-2.51,22.58a91.32,91.32,0,0,1-15,6.23l-17.74-14.19a8,8,0,0,0-5-1.75h-.48a73.93,73.93,0,0,1-8.68,0,8,8,0,0,0-5.48,1.74L100.45,215.8a91.57,91.57,0,0,1-15-6.23L82.89,187a8,8,0,0,0-2.64-5.1,74.11,74.11,0,0,1-6.14-6.14,8,8,0,0,0-5.1-2.64L46.43,170.6a91.32,91.32,0,0,1-6.23-15l14.19-17.74a8,8,0,0,0,1.74-5.48,73.93,73.93,0,0,1,0-8.68,8,8,0,0,0-1.74-5.48L40.2,100.45a91.57,91.57,0,0,1,6.23-15L69,82.89a8,8,0,0,0,5.1-2.64,74.11,74.11,0,0,1,6.14-6.14A8,8,0,0,0,82.89,69L85.4,46.43a91.32,91.32,0,0,1,15-6.23l17.74,14.19a8,8,0,0,0,5.48,1.74,73.93,73.93,0,0,1,8.68,0,8,8,0,0,0,5.48-1.74L155.55,40.2a91.57,91.57,0,0,1,15,6.23L173.11,69a8,8,0,0,0,2.64,5.1,74.11,74.11,0,0,1,6.14,6.14,8,8,0,0,0,5.1,2.64l22.58,2.51a91.32,91.32,0,0,1,6.23,15l-14.19,17.74A8,8,0,0,0,199.87,123.66Z"></path></svg>
+<span>Settings</span>
+</a>
+</nav>
+</aside>
+<main class="flex-1 p-8 overflow-y-auto">
+<header class="mb-8">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">Course Details: Advanced Biology</h1>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2 space-y-8">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<div class="space-y-4">
+<div>
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Course Description</h2>
+<p class="text-gray-600 dark:text-gray-300">This course delves into advanced biological concepts, including genetics, evolution, and ecology. Students will engage in hands-on laboratory work, research projects, and critical analysis of scientific literature.</p>
+</div>
+<div>
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Syllabus</h2>
+<p class="text-gray-600 dark:text-gray-300">The syllabus covers topics such as molecular biology, biodiversity, and ecosystem dynamics. Assessment includes exams, lab reports, and a final research paper.</p>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Enrolled Students</h2>
+<div class="overflow-x-auto">
+<table class="w-full table-auto text-left text-sm">
+<thead class="border-b border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 uppercase">
+<tr>
+<th class="px-4 py-3">Student Name</th>
+<th class="px-4 py-3">ID</th>
+<th class="px-4 py-3">Email</th>
+<th class="px-4 py-3 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="text-gray-800 dark:text-gray-200">
+<tr class="border-b border-gray-200 dark:border-gray-700 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="px-4 py-3 font-medium">Ethan Carter</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">2021001</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">ethan.carter@email.com</td>
+<td class="px-4 py-3 text-right"><a class="font-medium text-primary hover:underline" href="#">View Profile</a></td>
+</tr>
+<tr class="border-b border-gray-200 dark:border-gray-700 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="px-4 py-3 font-medium">Olivia Bennett</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">2021002</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">olivia.bennett@email.com</td>
+<td class="px-4 py-3 text-right"><a class="font-medium text-primary hover:underline" href="#">View Profile</a></td>
+</tr>
+<tr class="border-b border-gray-200 dark:border-gray-700 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="px-4 py-3 font-medium">Noah Thompson</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">2021003</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">noah.thompson@email.com</td>
+<td class="px-4 py-3 text-right"><a class="font-medium text-primary hover:underline" href="#">View Profile</a></td>
+</tr>
+<tr class="border-b border-gray-200 dark:border-gray-700 hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="px-4 py-3 font-medium">Ava Mitchell</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">2021004</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">ava.mitchell@email.com</td>
+<td class="px-4 py-3 text-right"><a class="font-medium text-primary hover:underline" href="#">View Profile</a></td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10">
+<td class="px-4 py-3 font-medium">Liam Harper</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">2021005</td>
+<td class="px-4 py-3 text-gray-500 dark:text-gray-400">liam.harper@email.com</td>
+<td class="px-4 py-3 text-right"><a class="font-medium text-primary hover:underline" href="#">View Profile</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="space-y-8">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Course Management</h2>
+<div class="space-y-3">
+<button class="w-full flex items-center justify-center h-10 px-4 rounded bg-primary text-white font-bold text-sm hover:bg-primary/90 transition-colors">Manage Roster</button>
+<button class="w-full flex items-center justify-center h-10 px-4 rounded bg-primary/10 dark:bg-primary/20 text-primary font-bold text-sm hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">View Course Evaluations</button>
+<button class="w-full flex items-center justify-center h-10 px-4 rounded bg-primary/10 dark:bg-primary/20 text-primary font-bold text-sm hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">Upload Materials</button>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Course Activities</h2>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<div>
+<p class="font-medium text-gray-800 dark:text-gray-200">Assignment 1</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due: 2024-09-15</p>
+</div>
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-800 dark:bg-green-900/50 dark:text-green-300">Submitted</span>
+</div>
+<div class="flex justify-between items-center">
+<div>
+<p class="font-medium text-gray-800 dark:text-gray-200">Quiz 1</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due: 2024-09-22</p>
+</div>
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300">Graded</span>
+</div>
+<div class="flex justify-between items-center">
+<div>
+<p class="font-medium text-gray-800 dark:text-gray-200">Lab Report 1</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Due: 2024-10-01</p>
+</div>
+<span class="px-3 py-1 text-xs font-semibold rounded-full bg-yellow-100 text-yellow-800 dark:bg-yellow-900/50 dark:text-yellow-300">Pending</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

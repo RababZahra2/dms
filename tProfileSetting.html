@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-10 border-b border-slate-200 dark:border-slate-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 text-primary">
+<svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5-10-5-10 5z"></path></svg>
+<h1 class="text-xl font-bold text-slate-900 dark:text-white">Academics Hub</h1>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Courses</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Calendar</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Messages</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="md:hidden p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDdz-zzcTL21GQnMlEP3-ExIildpujbdXhjJfX56RTKsdDE1SAn86wSdJA5cpvmO2L1SVMnbTKsdeIMgkC_FZex8SmJFxHvzizNKtLAscZ_tWMeqtVV3DTbGsNGbuwxGxj2YMxVj3gprNoT8wzpEuwhLslXJ_FOWQrsmVkfk1L8SmxQkOe-dvNeu4rmeMzaBv2BFQidt1NxOG7YUiwklRvRdIGDiT6OWgbmo_GjNW_gryXWCdireKtNBR-1WYnia2QoXQp3JK_vO_Xt");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+<div class="max-w-3xl mx-auto">
+<div class="mb-8">
+<h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">User Profile</h1>
+<p class="mt-2 text-slate-600 dark:text-slate-400">Manage your personal information and account settings.</p>
+</div>
+<div class="space-y-10">
+<div class="grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-3">
+<div>
+<h2 class="text-base font-semibold leading-7 text-slate-900 dark:text-white">Personal Information</h2>
+<p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">Update your name, email, and phone number.</p>
+</div>
+<div class="grid grid-cols-1 gap-6 md:col-span-2">
+<div class="col-span-1">
+<label class="block text-sm font-medium leading-6 text-slate-900 dark:text-white" for="full-name">Full Name</label>
+<div class="mt-2">
+<input class="block w-full rounded-lg border-0 py-2.5 px-3 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="full-name" name="full-name" type="text" value="Dr. Eleanor Vance"/>
+</div>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium leading-6 text-slate-900 dark:text-white" for="email">Email</label>
+<div class="mt-2">
+<input class="block w-full rounded-lg border-0 py-2.5 px-3 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="email" name="email" type="email" value="eleanor.vance@university.edu"/>
+</div>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium leading-6 text-slate-900 dark:text-white" for="phone-number">Phone Number</label>
+<div class="mt-2">
+<input class="block w-full rounded-lg border-0 py-2.5 px-3 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="phone-number" name="phone-number" type="tel" value="+1 (555) 123-4567"/>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-3">
+<div>
+<h2 class="text-base font-semibold leading-7 text-slate-900 dark:text-white">Change Password</h2>
+<p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">Update your password. Make sure it's a strong one.</p>
+</div>
+<div class="grid grid-cols-1 gap-6 md:col-span-2">
+<div class="col-span-1">
+<label class="block text-sm font-medium leading-6 text-slate-900 dark:text-white" for="current-password">Current Password</label>
+<div class="mt-2">
+<input class="block w-full rounded-lg border-0 py-2.5 px-3 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="current-password" name="current-password" type="password"/>
+</div>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium leading-6 text-slate-900 dark:text-white" for="new-password">New Password</label>
+<div class="mt-2">
+<input class="block w-full rounded-lg border-0 py-2.5 px-3 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="new-password" name="new-password" type="password"/>
+</div>
+</div>
+<div class="col-span-1">
+<label class="block text-sm font-medium leading-6 text-slate-900 dark:text-white" for="confirm-password">Confirm New Password</label>
+<div class="mt-2">
+<input class="block w-full rounded-lg border-0 py-2.5 px-3 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" id="confirm-password" name="confirm-password" type="password"/>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-3">
+<div>
+<h2 class="text-base font-semibold leading-7 text-slate-900 dark:text-white">Notifications</h2>
+<p class="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-400">Manage how you receive notifications.</p>
+</div>
+<div class="md:col-span-2 flex items-start">
+<button class="rounded-lg bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-semibold text-primary hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors" type="button">
+                                Manage Notification Preferences
+                            </button>
+</div>
+</div>
+</div>
+<div class="mt-12 flex items-center justify-end gap-x-6 border-t border-slate-900/10 dark:border-white/10 pt-6">
+<button class="text-sm font-semibold leading-6 text-slate-900 dark:text-white" type="button">Cancel</button>
+<button class="rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-primary/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" type="submit">Save Changes</button>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

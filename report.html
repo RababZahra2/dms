@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>SRZ</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #137fec;
+      }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-gray-900" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 bg-white/80 px-10 py-3 backdrop-blur-sm">
+<div class="flex items-center gap-4">
+<svg class="size-8 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold">Hitec University</h2>
+</div>
+<nav class="hidden items-center gap-6 md:flex">
+<a class="text-sm font-medium text-slate-600 hover:text-[var(--primary-color)]" href="#">Dashboard</a>
+<a class="text-sm font-medium text-slate-600 hover:text-[var(--primary-color)]" href="#">Departments</a>
+<a class="text-sm font-medium text-slate-600 hover:text-[var(--primary-color)]" href="#">Teachers</a>
+<a class="text-sm font-medium text-slate-600 hover:text-[var(--primary-color)]" href="#">Events</a>
+<a class="text-sm font-bold text-[var(--primary-color)]" href="#">Reports</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex size-10 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 hover:text-slate-700">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAwx8ufV-Bwh-T0U27sXMHWvAvGswMtacnscENQzuNqbPJORR5nOSFthwGztw4UirfpMBBbruhBpNed7d_0Rdc-wd43snBCWmbx46dG5x9scDXSjcT9QLPPMcZCiTqypDpBly-fgHvEOUfSoUoPK4DOAapBUiX5zMkwqMEcYV9ctadTjqD8uu36b-NgLlSe7yxYWQfLXMCCyNjXd1jZWd7405QB2A6xShA5B27u1wzqsT5LpQxaSOE3D_TXY55N8n9oJ5gvyE9OdVz");'></div>
+</div>
+</header>
+<main class="flex-1">
+<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+<div class="mb-8">
+<h1 class="text-4xl font-bold tracking-tight">Reports</h1>
+<p class="mt-2 text-slate-500">
+              Generate and download reports for departmental activities, teacher
+              evaluations, and events.
+            </p>
+</div>
+<div class="space-y-12">
+<div class="space-y-6">
+<h3 class="text-xl font-semibold">Report Type</h3>
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input checked="" class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="report_type" type="radio"/>
+<span class="font-medium">Teacher Performance</span>
+</label>
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="report_type" type="radio"/>
+<span class="font-medium">Event Outcomes</span>
+</label>
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="report_type" type="radio"/>
+<span class="font-medium">Department Achievements</span>
+</label>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-xl font-semibold">Timeframe</h3>
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input checked="" class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="timeframe" type="radio"/>
+<span class="font-medium">Weekly</span>
+</label>
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="timeframe" type="radio"/>
+<span class="font-medium">Monthly</span>
+</label>
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="timeframe" type="radio"/>
+<span class="font-medium">Custom Date Range</span>
+</label>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+<div>
+<label class="block text-sm font-medium" for="start-date">Start Date</label>
+<input class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm" id="start-date" type="date"/>
+</div>
+<div>
+<label class="block text-sm font-medium" for="end-date">End Date</label>
+<input class="mt-1 block w-full rounded-md border-slate-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm" id="end-date" type="date"/>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-xl font-semibold">Format</h3>
+<div class="flex flex-wrap gap-4">
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input checked="" class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="format" type="radio"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-red-500">
+                      picture_as_pdf
+                    </span>
+<span class="font-medium">PDF</span>
+</div>
+</label>
+<label class="flex cursor-pointer items-center gap-4 rounded-md border border-slate-200 bg-white p-4 transition-all hover:border-[var(--primary-color)] has-[:checked]:border-[var(--primary-color)] has-[:checked]:bg-blue-50 has-[:checked]:ring-2 has-[:checked]:ring-[var(--primary-color)]">
+<input class="h-5 w-5 border-slate-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" name="format" type="radio"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-green-500">
+                      description
+                    </span>
+<span class="font-medium">Excel</span>
+</div>
+</label>
+</div>
+</div>
+<div class="flex justify-end pt-6">
+<button class="flex items-center justify-center gap-2 rounded-md bg-[var(--primary-color)] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:ring-offset-2">
+<span class="material-symbols-outlined"> download </span>
+<span class="truncate">Generate Report</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,120 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #4f46e5;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden group/design-root" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="flex h-full grow">
+<aside class="flex w-64 flex-col border-r border-gray-200 bg-white p-6 shrink-0">
+<div class="flex items-center gap-4 mb-10">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1TOjVuVxSMd0-eEUVCRksqYvkI7ZfQrU2v0eVGVEpf_NGlvRtGWSTJbyaa4c2nX5wSy2buZ4PN_6bu7sYAlrpzq28ej1gbfqHZKcurtgs7TpjFxW5KfjVp5bMV8ROOAQygC9oGzno1PECgpahdTYORiLXmE5zsiTO5gVLA-wvqL63R7jjN7iplnWSU4EY4OChU_g0eF7Xm4CPdqCuEUMq2PrlaoxiZ8n_LJ1IAkdvhYy8mD1rrRBo5Z865CpzcmtJFwmvNJP0eAfh");'></div>
+<div>
+<h1 class="text-gray-800 text-base font-semibold">School Name</h1>
+<p class="text-sm text-gray-500">Teacher Portal</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 flex-1">
+<a class="flex items-center gap-3 rounded-lg px-4 py-2.5 text-gray-600 hover:bg-gray-100" href="#">
+<span class="material-symbols-outlined text-xl">dashboard</span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+
+<a class="flex items-center gap-3 rounded-lg px-4 py-2.5 text-gray-600 hover:bg-gray-100" href="#">
+<span class="material-symbols-outlined text-xl">assessment</span>
+<span class="text-sm font-medium">My Evaluations</span>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-4 py-2.5 text-gray-600 hover:bg-gray-100" href="#">
+<span class="material-symbols-outlined text-xl">event</span>
+<span class="text-sm font-medium">My Events</span>
+</a>
+<a class="flex items-center gap-3 rounded-lg bg-indigo-50 px-4 py-2.5 text-[var(--primary-color)]" href="#">
+<span class="material-symbols-outlined text-xl">campaign</span>
+<span class="text-sm font-semibold">Announcements</span>
+</a>
+</nav>
+<div class="flex flex-col gap-2 mt-auto">
+<a class="flex items-center gap-3 rounded-lg px-4 py-2.5 text-gray-600 hover:bg-gray-100" href="#">
+<span class="material-symbols-outlined text-xl">help_outline</span>
+<span class="text-sm font-medium">Help &amp; Support</span>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-4 py-2.5 text-gray-600 hover:bg-gray-100" href="#">
+<span class="material-symbols-outlined text-xl">logout</span>
+<span class="text-sm font-medium">Logout</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 bg-gray-50 p-8">
+<div class="max-w-4xl mx-auto">
+<div class="mb-8">
+<h1 class="text-3xl font-bold text-gray-800">Compose Announcement</h1>
+<p class="text-gray-500">For course: <span class="font-semibold text-gray-700">Introduction to Physics (PHY101)</span></p>
+</div>
+<div class="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2" for="subject">Subject</label>
+<input class="block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" id="subject" name="subject" placeholder="e.g., Mid-term Exam Schedule" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2" for="announcement-body">Announcement</label>
+<div class="rounded-lg border border-gray-300">
+<div class="flex items-center gap-2 border-b border-gray-300 p-2 bg-gray-50 rounded-t-lg">
+<button class="p-2 rounded hover:bg-gray-200" type="button">
+<span class="material-symbols-outlined text-lg text-gray-600">format_bold</span>
+</button>
+<button class="p-2 rounded hover:bg-gray-200" type="button">
+<span class="material-symbols-outlined text-lg text-gray-600">format_italic</span>
+</button>
+<button class="p-2 rounded hover:bg-gray-200" type="button">
+<span class="material-symbols-outlined text-lg text-gray-600">format_underlined</span>
+</button>
+<button class="p-2 rounded hover:bg-gray-200" type="button">
+<span class="material-symbols-outlined text-lg text-gray-600">format_list_bulleted</span>
+</button>
+<button class="p-2 rounded hover:bg-gray-200" type="button">
+<span class="material-symbols-outlined text-lg text-gray-600">format_list_numbered</span>
+</button>
+<button class="p-2 rounded hover:bg-gray-200" type="button">
+<span class="material-symbols-outlined text-lg text-gray-600">link</span>
+</button>
+</div>
+<textarea class="block w-full border-0 resize-y p-4 focus:ring-0 sm:text-sm" id="announcement-body" name="announcement-body" placeholder="Compose your announcement..." rows="10"></textarea>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2" for="send-time">Send Time</label>
+<select class="block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" id="send-time" name="send-time">
+<option>Send immediately</option>
+<option>Schedule for later</option>
+</select>
+</div>
+<div class="hidden">
+</div>
+</div>
+<div class="flex justify-end items-center gap-4 pt-6 border-t border-gray-200 mt-6">
+<button class="h-10 px-5 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-50" type="button">Cancel</button>
+<button class="flex h-10 items-center justify-center rounded-lg bg-[var(--primary-color)] px-5 text-sm font-medium text-white transition-colors hover:bg-indigo-700" type="submit">
+<span>Send Announcement</span>
+<span class="material-symbols-outlined ml-2 text-base">send</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
